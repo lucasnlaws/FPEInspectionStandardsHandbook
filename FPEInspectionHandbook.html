@@ -1,9 +1,14 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+<link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png" sizes="192x192">
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-<title>消防用設備等 点検基準・要領ハンドブック（サンプル版）</title>
+<title>消防設備点検ハンドブック</title>
 <style>
 :root{
   --navy:#1a3a5c;
@@ -2402,5 +2407,12 @@ function scan(){document.querySelectorAll('#numsearch,#numlist input,.memobox te
 scan();new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});
 })();
 </script>
+<script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js')
+        .then(() => console.log('Service Worker registered'))
+        .catch(err => console.log('SW registration failed', err));
+    }
+  </script>
 </body>
 </html>
