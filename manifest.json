@@ -1,6 +1,6 @@
 {
-  "short_name": "FPEInspectionHandbook",
-  "name": "FPEInspectionHandbook",
+  "short_name": "FPEInspectionHandbook.html",
+  "name": "FPEInspectionHandbook.html",
   "display": "standalone",
   "start_url": "index.html",
   "background_color": "#ffffff",
