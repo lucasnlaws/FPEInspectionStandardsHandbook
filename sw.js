@@ -1,7 +1,7 @@
 const CACHE_NAME = 'fpe-tool-v1';
 const urlsToCache = [
   'index.html',
-  'FPEDesignSupportTool.html',
+  'FPEInspectionHandbook.html',
   'manifest.json',
   'icon-192.png',
   'icon-512.png'
