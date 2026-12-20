@@ -1,20 +1,27 @@
 {
-  "short_name": "FPEInspectionHandbook.html",
-  "name": "FPEInspectionHandbook.html",
+  "id": "./",
+  "name": "消防設備点検基準ハンドブック",
+  "short_name": "点検ハンドブック",
+  "description": "消防設備の点検基準、要領を確認するアプリ",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "start_url": "index.html",
-  "background_color": "#ffffff",
-  "theme_color": "#2563eb",
+  "orientation": "any",
+  "background_color": "#f3f5f8",
+  "theme_color": "#2f4bd8",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
